@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Warung Ajib</string>
+    
+    <!-- Facebook Configuration -->
+    <!-- App ID dari Facebook Developers Console -->
+    <string name="facebook_app_id">2179564166184418</string>
+    <string name="facebook_client_token">84cceffa788753ebfcf7342b95852e7e7e</string>
+    <string name="fb_login_protocol_scheme">fb2179564166184418</string>
+</resources>

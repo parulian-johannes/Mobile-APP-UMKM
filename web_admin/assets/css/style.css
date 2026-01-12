@@ -1,0 +1,157 @@
+:root {
+    --primary-gradient: linear-gradient(135deg, #FF5722 0%, #FF7043 100%);
+    --secondary-gradient: linear-gradient(135deg, #FF7043 0%, #FFC107 100%);
+    --accent-gradient: linear-gradient(135deg, #FFC107 0%, #FFD54F 100%);
+    --primary-color: #FF5722;
+    --primary-light: #FF7043;
+    --primary-dark: #E64A19;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FFF8F5;
+}
+
+.bg-gradient-primary {
+    background: var(--primary-gradient);
+    min-height: 100vh;
+}
+
+.bg-login-image {
+    background: var(--primary-gradient);
+}
+
+.card {
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(255, 87, 34, 0.08);
+}
+
+.btn-primary {
+    background: var(--primary-gradient);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #E64A19 0%, #FF5722 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 87, 34, 0.4);
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: var(--primary-gradient);
+    color: white;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    margin: 0.25rem 1rem;
+    transition: all 0.3s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar .nav-link i {
+    width: 24px;
+}
+
+.card-stat {
+    border-left: 4px solid;
+    transition: transform 0.3s;
+    background: white;
+}
+
+.card-stat:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(255, 87, 34, 0.15);
+}
+
+.card-stat.primary {
+    border-left-color: #FF5722;
+}
+
+.card-stat.success {
+    border-left-color: #4CAF50;
+}
+
+.card-stat.warning {
+    border-left-color: #FFC107;
+}
+
+.card-stat.info {
+    border-left-color: #FF7043;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 87, 34, 0.05);
+}
+
+.badge {
+    padding: 0.5em 0.75em;
+}
+
+.status-pending {
+    background: #FFC107;
+}
+
+.status-paid {
+    background: #FF7043;
+}
+
+.status-processing {
+    background: #FF5722;
+}
+
+.status-shipped {
+    background: #2196F3;
+}
+
+.status-delivered {
+    background: #4CAF50;
+}
+
+.status-cancelled {
+    background: #D32F2F;
+}
+
+.input-group-text {
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+}
+
+.form-control:focus {
+    border-color: #FF5722;
+    box-shadow: 0 0 0 0.25rem rgba(255, 87, 34, 0.25);
+}
+
+.modal-header {
+    background: var(--primary-gradient);
+    color: white;
+}
+
+.btn-gradient-primary {
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+}
+
+.btn-gradient-success {
+    background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+    color: white;
+    border: none;
+}
+
+.btn-gradient-danger {
+    background: linear-gradient(135deg, #FF5252 0%, #E53935 100%);
+    color: white;
+    border: none;
+}
